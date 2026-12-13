@@ -142,3 +142,9 @@ hit@k is the share of questions with the known paper in the top k; MRR is the me
 ```
 
 The tests run offline and need `pdftotext`. See [`CHANGELOG.md`](CHANGELOG.md), [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`SECURITY.md`](SECURITY.md). License: [MIT](LICENSE).
+
+## Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25146664.svg)](https://doi.org/10.5281/zenodo.25146664)
+
+Cite the [13 December 2026 snapshot](https://doi.org/10.5281/zenodo.25146665) to identify this exact archive. The [project DOI](https://doi.org/10.5281/zenodo.25146664) covers all versions.
